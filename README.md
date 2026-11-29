@@ -64,18 +64,18 @@ Raw Xiaohongshu posts are not redistributed because of platform-policy and priva
 
 ## Citation
 
-Cite the published **EMNLP 2026 Main Conference** proceedings paper: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.379/). The [arXiv preprint](https://arxiv.org/abs/2605.01017) is also available.
+Cite the published EMNLP 2026 main-conference paper. [ACL Anthology](https://aclanthology.org/2026.emnlp-main.379/) · [DOI 10.18653/2026.emnlp-main.379](https://doi.org/10.18653/2026.emnlp-main.379) · [Download ACL BibTeX](https://aclanthology.org/2026.emnlp-main.379.bib)
 
 ### ACL style — EMNLP 2026
 
 ```text
-Hua Zhao, Jiapei Gu, and Michelle Mingyue Gu. 2026. Psychologically Potent, Computationally Invisible: LLMs Generate Social-Comparison-Eliciting Posts They Fail to Detect. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing, pages 8659–8678, Budapest, Hungary. Association for Computational Linguistics.
+Hua Zhao, Jiapei Gu, and Michelle Mingyue Gu. 2026. Psychologically Potent, Computationally Invisible: LLMs Generate Social-Comparison-Eliciting Posts They Fail to Detect. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing, pages 8659–8678, Budapest, Hungary. Association for Computational Linguistics. https://doi.org/10.18653/2026.emnlp-main.379
 ```
 
 ### APA 7 — EMNLP 2026
 
 ```text
-Zhao, H., Gu, J., & Gu, M. M. (2026). Psychologically potent, computationally invisible: LLMs generate social-comparison-eliciting posts they fail to detect. In H.-Y. Lee, S. Dev, J. Li, & D. Elliott (Eds.), Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (pp. 8659–8678). Association for Computational Linguistics. https://aclanthology.org/2026.emnlp-main.379/
+Zhao, H., Gu, J., & Gu, M. M. (2026). Psychologically potent, computationally invisible: LLMs generate social-comparison-eliciting posts they fail to detect. In H.-Y. Lee, S. Dev, J. J. Li, & D. Elliott (Eds.), Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (pp. 8659–8678). Association for Computational Linguistics. https://doi.org/10.18653/2026.emnlp-main.379
 ```
 
 ### BibTeX — ACL Anthology
@@ -88,7 +88,7 @@ Zhao, H., Gu, J., & Gu, M. M. (2026). Psychologically potent, computationally in
       Gu, Michelle Mingyue",
     editor = "Lee, Hung-Yi  and
       Dev, Sunipa  and
-      Li, Jessy  and
+      Li, Junyi Jessy  and
       Elliott, Desmond",
     booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
     month = oct,
@@ -96,7 +96,8 @@ Zhao, H., Gu, J., & Gu, M. M. (2026). Psychologically potent, computationally in
     address = "Budapest, Hungary",
     publisher = "Association for Computational Linguistics",
     url = "https://aclanthology.org/2026.emnlp-main.379/",
+    doi = "10.18653/2026.emnlp-main.379",
     pages = "8659--8678",
-    ISBN = "979-8-89176-459-0",
+    ISBN = "979-8-89176-459-0"
 }
 ```

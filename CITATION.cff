@@ -36,7 +36,7 @@ preferred-citation:
     - family-names: Dev
       given-names: Sunipa
     - family-names: Li
-      given-names: Jessy
+      given-names: Junyi Jessy
     - family-names: Elliott
       given-names: Desmond
   year: 2026
@@ -50,4 +50,5 @@ preferred-citation:
   start: 8659
   end: 8678
   isbn: "979-8-89176-459-0"
+  doi: "10.18653/2026.emnlp-main.379"
   url: "https://aclanthology.org/2026.emnlp-main.379/"
