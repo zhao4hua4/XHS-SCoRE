@@ -4,11 +4,13 @@
 
 **Hua Zhao · Jiapei Gu · Michelle Mingyue Gu**
 
+English · [简体中文](README.zh-CN.md)
+
 [![EMNLP 2026 Main](https://img.shields.io/badge/EMNLP%202026-Main%20Conference-1f6feb)](https://2026.emnlp.org/)
 [![ACL Anthology](https://img.shields.io/badge/ACL%20Anthology-EMNLP%202026-1f6feb)](https://aclanthology.org/2026.emnlp-main.379/)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.01017-b31b1b.svg)](https://arxiv.org/abs/2605.01017)
 [![Interactive Paper](https://img.shields.io/badge/Interactive%20Paper-PAPER.md-6f42c1)](PAPER.md)
-[![Version](https://img.shields.io/badge/version-v0.9.0-2ea44f)](VERSION)
+[![Version](https://img.shields.io/badge/version-v1.0.0-2ea44f)](VERSION)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)](LICENSE)
 
 > 🤖 **AI/agent entry point:** [`PAPER.md`](PAPER.md) is the complete interactive paper companion. It is also referenced by [`AGENTS.md`](AGENTS.md).
@@ -51,7 +53,7 @@ The paper shows that this reader-grounded signal is behaviorally consequential a
 
 ## Repository contents
 
-- [`PAPER.md`](PAPER.md) — complete AI-readable paper companion, methods, results, prompts, limitations, FAQ, and references
+- Paper companion ([English](PAPER.md) · [简体中文](PAPER.zh-CN.md)) — methods, results, prompts, limitations, FAQ, and references
 - [`docs/collector-protocol-en.md`](docs/collector-protocol-en.md) — curated English reconstruction of the collector instructions
 - [`data/`](data/) — policy-compliant generated stimuli
 - [`scripts/`](scripts/) — encoder configurations and prompted-LLM runners

@@ -2,12 +2,14 @@
 
 # XHS-SCoRE Interactive Paper Companion
 
+English · [简体中文](PAPER.zh-CN.md)
+
 ## Document status
 
 - **Paper:** Psychologically Potent, Computationally Invisible: LLMs Generate Social-Comparison-Eliciting Posts They Fail to Detect
 - **Authors:** Hua Zhao, Jiapei Gu, Michelle Mingyue Gu
 - **Venue:** Published in the EMNLP 2026 Main Conference proceedings, pages 8659–8678
-- **Repository version:** v0.9.0
+- **Repository version:** v1.0.0
 - **ACL Anthology:** https://aclanthology.org/2026.emnlp-main.379/
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.379
 - **arXiv preprint:** https://arxiv.org/abs/2605.01017
@@ -441,7 +443,7 @@ The repository supports **procedural reproducibility**, not reproduction of the 
 | `scripts/llm/` | Prompted-classification runners |
 | `videoinstruction.md` | Original machine-transcribed Chinese collector instructions |
 | `docs/collector-protocol-en.md` | Curated English collector protocol |
-| `PAPER.md` | Interactive paper companion |
+| `PAPER.md`, `PAPER.zh-CN.md` | Interactive paper companion in English and Simplified Chinese |
 | `citation.bib`, `CITATION.cff` | EMNLP 2026 proceedings citation metadata |
 
 Raw Xiaohongshu posts are not released. Researchers can instantiate the same workflow with a new policy-compliant sample, another reader population, or another platform while preserving the distinction among original reader responses, calibration checks, model predictions, and aggregate analyses.
